@@ -24,6 +24,14 @@ This repository contains VHDL hardware descriptions for combinational logic, seq
 
 ---
 
+## 📊 Key Figures
+| Design | Clock / timing | Result |
+|---|---|---|
+| `bitpattern.vhd` | 100 MHz ÷ 5,000,000 | 20 Hz step rate (50 ms per step), 13-state traveler pattern on 8 LEDs |
+| `pwm_dimming.vhd` | 100 MHz ÷ 1,001 enable, 8-bit counter | 2 independent PWM channels (red, green), 256 brightness levels each, ≈ 390 Hz PWM frequency – above visible flicker |
+
+---
+
 ## 🛠️ Technical Stack & Tools
 * **Hardware Description Language:** VHDL (`IEEE.STD_LOGIC_1164`, `IEEE.NUMERIC_STD`)
 * **Hardware:** Lattice FPGA (IcoBoard v1), IcoExp-Board, Raspberry Pi 3 Model B
